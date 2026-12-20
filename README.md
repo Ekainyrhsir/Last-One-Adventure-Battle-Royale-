@@ -2,7 +2,7 @@
 
 Sobrevive, abre cajas de armas, gira la ruleta de skins y sé el último en pie en **Last One**, un juego Battle Royale 3D gratuito jugable directamente desde el navegador en PC, móvil o iPad.
 
-👉 **[JUGAR AHORA GRATIS](https://github.io)**
+👉 **[JUGAR AHORA GRATIS](https://ekainyrhsir.github.io/Last-One-Adventure-Battle-Royale-/)**
 
 ### ✨ Características
 * **Lobby 3D interactivo** con vista previa de personajes.
